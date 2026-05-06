@@ -1,5 +1,5 @@
 public class HolaMundo {
     static void main() {
-        IO.println("Hola Mundo Java");
+        IO.println("Hola Mundo");
     }
 }
